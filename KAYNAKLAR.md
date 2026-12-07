@@ -12,3 +12,7 @@
 - The archaeological site of Göbekli Tepe - main excavation area.png — German Archaeological Institute, photo E. Kücük., Wikimedia Commons, CC BY 4.0
 - Göbekli Tepe 29.05.2010 Ausgrabung 521.jpg — Volker Höhfeld, Wikimedia Commons, CC BY-SA 4.0
 - Göbekli Tepe - 100525.jpg — Rolf Cosar, Wikimedia Commons, CC BY-SA 4.0
+
+## 04 – Voynich El Yazması
+
+- Voynich Manuscript (MS 408) sayfa taramaları — Beinecke Rare Book & Manuscript Library, Yale University; Wikimedia Commons, kamu malı (Public domain)
