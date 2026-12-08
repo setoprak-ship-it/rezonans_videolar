@@ -1,5 +1,20 @@
 # Görsel kaynakları
 
+## 07 – Antikythera Mekanizması
+
+- Antikythera.JPG — Jimmyoneill (English Wikipedia), Wikimedia Commons, CC BY-SA 3.0
+- Antikythera philosopher.JPG — Atina Ulusal Arkeoloji Müzesi, Wikimedia Commons, CC BY-SA 3.0
+- Antikythera Fragment A (Front).webp — Logg Tandy, Wikimedia Commons, CC BY 4.0
+- Antikythera Fragment A (Back).webp — Logg Tandy, Wikimedia Commons, CC BY-SA 4.0
+- Antikythera Fragment C (Front).webp — Logg Tandy, Wikimedia Commons, CC BY 4.0
+- Antikythera model front panel Mogi Vicentini 2007.JPG — Mogi Vicentini, Wikimedia Commons, CC BY 2.5
+- Mechanism of Antikythera - Kotsanas version - front side.jpg — Denexeitelos, Wikimedia Commons, CC BY 4.0
+- AntikytheraMechanismSchematic-Freeth12.png — SkoreKeep, Wikimedia Commons, CC BY-SA 3.0
+- DerekdeSollaPrice.jpg — Artistsmarket (English Wikipedia), Wikimedia Commons, kamu malı (Public domain)
+- Wells clock.jpg — DeFacto, Wikimedia Commons, CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi (saat mekanizması tıkırtısı, Frig dizisi motif, dalga sesi)
+- Seslendirme: Speko (Cartesia, Türkçe hazır ses)
+
 ## 06 – Piri Reis Haritası
 
 - Piri reis world map 01.jpg — Piri Reis, 1513 (Topkapı Sarayı Müzesi), Wikimedia Commons, kamu malı (Public domain)
