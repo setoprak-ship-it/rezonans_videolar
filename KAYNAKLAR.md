@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 06 – Piri Reis Haritası
+
+- Piri reis world map 01.jpg — Piri Reis, 1513 (Topkapı Sarayı Müzesi), Wikimedia Commons, kamu malı (Public domain)
+- Piri reis.jpg — Piri Reis heykeli, Karaman; foto Karamanli86, Wikimedia Commons, CC BY-SA 4.0
+- Topkapi B16-07.jpg — Roweromaniak, Wikimedia Commons, CC BY-SA 2.5
+- ComparisonOfPiriReis1513MapTo1502CantinoPlanisphere.png — Robert Jones, Wikimedia Commons, CC BY-SA 4.0
+- Antarctica Without Ice Sheet.png — Robert A. Rohde / Global Warming Art, Wikimedia Commons, CC BY-SA 3.0
+- Orbis Terrarum Typus … Petro Plancio 1594.jpg — Petrus Plancius, 1594, Wikimedia Commons, kamu malı (Public domain)
+- Müzik: Rezonans için özel üretildi (ud benzeri Hicaz motifi, dalga sesi)
+- Seslendirme: Speko (Cartesia, Türkçe hazır ses)
+
 ## 05 – Göbeklitepe
 
 - Göbekli Tepe - landscape.jpg — Radosław Botev, Wikimedia Commons, CC BY 3.0 pl
