@@ -1,5 +1,14 @@
 # Görsel kaynakları
 
+## 31 · Ötzi, Buz Adamı
+- Ricostruzione di Ötzi.jpg, Ricostruzione di Ötzi - Particolare del volto.jpg — Mannivu · CC BY-SA 4.0
+- Ötzi Museum Bozen - panoramio.jpg — Andre Schade · CC BY 3.0
+- ReconstructedOetziAxe.jpg — Bullenwächter · CC BY 3.0
+- 250207 전곡선사박물관 18.jpg — Aspere · CC0
+- Similaungletscher und Similaunspitze.jpg — Uwelino · CC BY-SA 4.0
+- Obelisk Eismann Fundstelle 20090908b.jpg — Tigerente · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 23 · Flannan deniz feneri
 - The lighthouse on Eilean Mor of the Flannan Isles (geograph 100454) — Marc Calhoun · CC BY-SA 2.0
 - Flannan Isles (geograph 3201924, 3206197, 3201960, 3204900, 3206191, 3201954) — Chris Downer · CC BY-SA 2.0
