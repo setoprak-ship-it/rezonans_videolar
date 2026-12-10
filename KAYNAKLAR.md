@@ -1,5 +1,13 @@
 # Görsel kaynakları
 
+## 36 · Kailasa
+- Kailasa Ellora.jpg, Ellora Cave 16 Kailasa Temple.jpg — Shishirdasika · CC BY-SA 4.0
+- Kailasa temple overview, Ellora.jpg — Ms Sarah Welch · CC BY-SA 4.0
+- Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01.jpg — Rohit Sharma · CC BY-SA 4.0
+- Kailash Temple, Ellora (4242684153).jpg — Kunal Mukherjee · CC BY-SA 2.0
+- Ellora Caves, India: Majestic Kailasa Temple; Pillars at Kailasa Temple; Kailasanatha Temple 2 — Vyacheslav Argenberg · CC BY 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 30 · İndus Yazısı
 - "Unicorn" Seal from Mohenjodaro, National Museum, Delhi — SpeakingArch · CC BY-SA 4.0
 - Indus civilisation seal unicorn at Indian Museum, Kolkata — Royroydeb · CC BY-SA 4.0
