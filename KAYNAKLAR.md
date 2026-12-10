@@ -1,5 +1,15 @@
 # Görsel kaynakları
 
+## 35 · Büyük Zimbabve
+- Great inclosure - Great Zimbabwe (15), Great Zimbabwe (10) — Fanny Schertzer · CC BY 3.0
+- Great-zim-aerial-looking-West.JPG — Janice Bell · CC BY-SA 4.0
+- The Great Zimbabwe Hill Complex; Conical Tower - Great Enclosure II (siyah-beyaza çevrildi) — Andrew Moore · CC BY-SA 2.0
+- Great Zimbabwe 8.jpg — Mike from Vancouver · CC BY 2.0
+- Western Entrance to the Great Enclosure - Great Zimbabwe I; Hill Complex - Great Zimbabwe I — andryn2006 · CC BY-SA 2.0
+- Soapstone birds on pedestals.jpg — James Theodore Bent · kamu malı
+- Close up of the Zimbabwe Bird on a flag manufactured in Zimbabwe.jpg — Bruce Berry · CC0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 17 · Phaistos Diski
 - Phaistos Disc — Side A.jpg, Phaistos Disc — Side B.jpg — Gleb Simonov · kamu malı
 - Phaistos Disc - Side A - 6380 - crop1.jpg — C messier, düzenleme Bammesk · CC BY-SA 4.0
