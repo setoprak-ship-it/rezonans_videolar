@@ -1,5 +1,11 @@
 # Görsel kaynakları
 
+## 34 · Karahantepe
+- Karahantepe2.jpg — Vincent Vega · CC BY-SA 4.0
+- Structure AB, Pillars Shrine with Porthole Window to AD and Carved Head, Karahantepe (1, 2); Enclosure with T Shaped Pillars, Karahantepe (2) — tobeytravels · CC BY-SA 4.0
+- Urfa museum Karahantepe Human statue Neolithic Age in 2025 9275; Human statue with leopard on back (cleaned up); Statue of Vulture 9253 — Dosseman · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 16 · Derinkuyu
 - Derinkuyu Underground City.JPG — Bjørn Christian Tørrissen · CC BY-SA 3.0
 - Derinkuyu main square 01.jpg — Codas · CC BY-SA 4.0
