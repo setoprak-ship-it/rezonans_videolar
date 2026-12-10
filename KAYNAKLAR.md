@@ -1,5 +1,10 @@
 # Görsel kaynakları
 
+## 29 · Yonaguni Anıtı
+- Yonaguni Monument Twin Megaliths (with Divers), Arch, (above the Water), At the Yonaguni Monument, Big Turtle Rock — Melkov · CC0
+- Yonaguni Monument DSC02807, DSC02850 — Vincent Lou · CC BY 2.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 34 · Karahantepe
 - Karahantepe2.jpg — Vincent Vega · CC BY-SA 4.0
 - Structure AB, Pillars Shrine with Porthole Window to AD and Carved Head, Karahantepe (1, 2); Enclosure with T Shaped Pillars, Karahantepe (2) — tobeytravels · CC BY-SA 4.0
