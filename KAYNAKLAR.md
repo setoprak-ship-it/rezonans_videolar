@@ -1,5 +1,13 @@
 # Görsel kaynakları
 
+## 16 · Derinkuyu
+- Derinkuyu Underground City.JPG — Bjørn Christian Tørrissen · CC BY-SA 3.0
+- Derinkuyu main square 01.jpg — Codas · CC BY-SA 4.0
+- Derinkuyu staircase.jpg, Derinkuyu chamber.jpg, Derinkuyu door.jpg — TobyJ · CC BY-SA 4.0
+- Derinkuyu Underground City Türkiye.jpg — Joe Wallace · CC BY-SA 2.0
+- Derinkuyu Underground City 9831 Nevit.jpg — Nevit Dilmen · CC BY-SA 3.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 15 · Puma Punku
 - Puma Punku fotoğrafları (7_Puma_Punku, Puma_Punku5/6/9/10/11/12/14) — Brattarb · CC BY-SA 3.0
 - H blokları, oyma haç, temel levhası kenet yuvaları, manzara — Janikorpi · CC BY-SA 3.0
