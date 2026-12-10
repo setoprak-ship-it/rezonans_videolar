@@ -1,5 +1,15 @@
 # Görsel kaynakları
 
+## 37 · Tunç Çağı çöküşü ve Deniz Kavimleri
+- Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg — Ramses III dönemi sanatçısı (çizim) · kamu malı
+- Medinet Habu Ramses III. Tempel Nordostwand 50 (renk/kontrast düzenlendi), Erster Hof 21 — Olaf Tausch · CC BY 3.0
+- Ugarit (أُوغَارِيت), Syria - Palace ruins - PHBZ024 2016 0253 - Dumbarton Oaks.jpg — Frank Kidner · CC BY-SA 4.0
+- Ugarit ruins - panoramio.jpg — Alen Ištoković · CC BY 3.0
+- Oxhide ingots at the Numismatic Museum, Athens.jpg — Odysses · CC BY-SA 4.0
+- Lion Gate, Hattusa 01.jpg; Sphinx Gate, Hattusa 01.jpg — Bernard Gagnon · CC BY-SA 3.0
+- Lion Gate, Mycenae, 201505.jpg — Zde · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 31 · Ötzi, Buz Adamı
 - Ricostruzione di Ötzi.jpg, Ricostruzione di Ötzi - Particolare del volto.jpg — Mannivu · CC BY-SA 4.0
 - Ötzi Museum Bozen - panoramio.jpg — Andre Schade · CC BY 3.0
