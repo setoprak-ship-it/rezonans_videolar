@@ -1,5 +1,14 @@
 # Görsel kaynakları
 
+## 24 · Gunung Padang
+- Situs Megalitikum Gunung Padang Cianjur.jpg — RaiyaniM · CC BY-SA 4.0
+- Gunung Padang's main stair.jpeg, Gunung Padang 5th terrace.jpeg — Beeyan · CC BY-SA 3.0
+- Gunung Padang Megalithic Sites 01.jpg — Gilangsmntr · CC BY-SA 4.0
+- Gunung Padang Bimasakti.jpg — Mangeded · CC BY-SA 4.0
+- Situs Gunung Padang.jpg, Situs Megalithikum Gunung Padang.jpg — Arie Basuki · CC BY-SA 4.0
+- Situs Gunung Padang, Kabupaten Cianjur, Jawa Barat, 13042013.jpg — Ardy79 · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 19 · Stonehenge
 - Sunrise at Stonehenge- Red sky in the morning.jpg — Stonehenge Stone Circle · CC BY 2.0
 - Stonehenge - geograph.org.uk - 1621156.jpg, 1621129.jpg; Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg — Peter Trimming · CC BY-SA 2.0
