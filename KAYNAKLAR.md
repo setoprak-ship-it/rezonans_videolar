@@ -1,5 +1,13 @@
 # Görsel kaynakları
 
+## 38 · Codex Gigas
+- Codex-Gigas-Devil-enhanced.jpg — Herman the Recluse (13. yy) · CC0
+- CodexGigas 106 Daniel.jpg; CodexGigas 505 Matthew.jpg — Podlažice Benedikten Manastırı · kamu malı
+- Codex Gigas facsimile.jpg — Michal Maňas · CC BY 2.5
+- National Library of Sweden.jpg — Oleg Yunakov · CC BY-SA 4.0
+- Slottsbranden 1697.jpg — bilinmeyen sanatçı · kamu malı
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 32 · Teotihuacan Cıva Tüneli
 - Teotihuacan, Citadel, Temple of the Feathered Serpent; Pyramid of the Sun and Avenue of the Dead — Arian Zwegers · CC BY 2.0
 - Teotihuacán, México, 2013-10-13, DD 80.JPG — Diego Delso · CC BY-SA 3.0
