@@ -1,5 +1,14 @@
 # Görsel kaynakları
 
+## 18 · Roanoke'un Kayıp Kolonisi
+- William Ludwell Sheppard & William James Linton - CROATOAN, The Lost Colony (John White).jpg — kamu malı
+- Fort Raleigh National Historic Site, Manteo, Roanoke Island, North Carolina (14459029412).jpg — Ken Lund · CC BY-SA 2.0
+- Fort Raleigh National Historic Site earthworks 3 - Sarah Stierch.jpg — Sarah Stierch · CC BY 4.0
+- Baptism of Virginia Dare (NYPL Hades-256376-EM14623).jpg — NYPL · kamu malı
+- Croatoan Tree, Roanoke Island (21952140799).jpg — State Archives of North Carolina · kamu malı
+- A chiefe Herowan.jpg — John White · kamu malı
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 37 · Tunç Çağı çöküşü ve Deniz Kavimleri
 - Medinet Habu Ramses III. Tempel Nordostwand Abzeichnung 01.jpg — Ramses III dönemi sanatçısı (çizim) · kamu malı
 - Medinet Habu Ramses III. Tempel Nordostwand 50 (renk/kontrast düzenlendi), Erster Hof 21 — Olaf Tausch · CC BY 3.0
