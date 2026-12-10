@@ -1,5 +1,11 @@
 # Görsel kaynakları
 
+## 33 · Hessdalen Işıkları
+- Hessdalen - Fo30141603210072/088/095/105/117/148.jpg — Arkivverket · CC BY-SA 4.0
+- Night In Paradise (138497861).jpeg (temsilî, Lofoten) — Russo Francesco · CC BY 3.0
+- Ball lightning.jpg (19. yy çizimi) — kamu malı
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 24 · Gunung Padang
 - Situs Megalitikum Gunung Padang Cianjur.jpg — RaiyaniM · CC BY-SA 4.0
 - Gunung Padang's main stair.jpeg, Gunung Padang 5th terrace.jpeg — Beeyan · CC BY-SA 3.0
