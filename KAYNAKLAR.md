@@ -1,5 +1,14 @@
 # Görsel kaynakları
 
+## 12 – Nazca Çizgileri
+
+- Líneas de Nazca, Nazca, Perú, 2015-07-29 (DD 39, 46, 49, 52, 54, 55, 58, 61, 62) — Diego Delso, CC BY-SA 4.0
+- 04-Nazca Lines-nX-36.jpg, nX-54.jpg — PsamatheM, CC BY-SA 4.0
+- Nazca Lines SPOT 1311.jpg — CNES / Spot Image, CC BY-SA 3.0
+- NEO nazca lines big.jpg — kamu malı
+- Maria Reiche.jpg (anıt) — Kevo287, CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 11 – Tunguska
 
 - Tunguska Ereignis-1.jpg — Kulik seferi, Mayıs 1929, kamu malı
