@@ -1,5 +1,19 @@
 # Görsel kaynakları
 
+## 09 – Baalbek
+
+- Baalbek- largest stone.jpg, Baalbek-stoneofpregnantwoman.jpg — Ralph Ellis, CC BY-SA 4.0
+- The Gateway to the Great Temple at Baalbec — David Roberts 1841, Royal Academy of Arts, kamu malı
+- Lebanon, Baalbek, Temple of Jupiter.jpg; Ancient temple complex … Roman columns.jpg — Vyacheslav Argenberg, CC BY 4.0
+- Temple of Jupiter, Baalbek, Bekaa Valley.JPG — Plamen Matanski, CC BY 3.0
+- Trilithon of Baalbek 3.jpg — Brattarb, CC BY-SA 3.0
+- Colossal Hewn Block, Ancient Quarries Baalbek.jpg — Oregon State University Archives, kamu malı
+- Megaliths in Baalbek quarry 10200.JPG — Lodo27, CC BY-SA 3.0
+- Baalbek - temple de Jupiter - chapiteau.jpg — Eusebius, CC BY 3.0
+- 1921 reconstruction of the Baalbek temple complex — Bruno Schulz, kamu malı
+- Temple of Bacchus.jpg — Saadedine Al Saidi, CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 08 – Dyatlov Geçidi
 
 - Dyatlov Pass incident 02.jpg — Sovyet müfettişleri, 26 Şubat 1959, Wikimedia Commons, kamu malı (Public domain)
