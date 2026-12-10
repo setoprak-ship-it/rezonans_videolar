@@ -1,5 +1,15 @@
 # Görsel kaynakları
 
+## 32 · Teotihuacan Cıva Tüneli
+- Teotihuacan, Citadel, Temple of the Feathered Serpent; Pyramid of the Sun and Avenue of the Dead — Arian Zwegers · CC BY 2.0
+- Teotihuacán, México, 2013-10-13, DD 80.JPG — Diego Delso · CC BY-SA 3.0
+- Teotihuacan Feathered Serpent (Jami Dwyer).jpg — Jami Dwyer · CC BY-SA 2.0
+- Temple of the feathered serpent detail.jpg — JK23JK23 · CC BY-SA 3.0
+- Teotihuacan-Temple of the Feathered Serpent-3031.jpg — jschmeling · CC BY 2.0
+- Mercury (Element - 80) 1.jpg — James St. John · CC BY 2.0
+- Pyrite - Huanzala mine, Huallanca, Bolognesi, Ancash, Peru.jpg — Ivar Leidus · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 18 · Roanoke'un Kayıp Kolonisi
 - William Ludwell Sheppard & William James Linton - CROATOAN, The Lost Colony (John White).jpg — kamu malı
 - Fort Raleigh National Historic Site, Manteo, Roanoke Island, North Carolina (14459029412).jpg — Ken Lund · CC BY-SA 2.0
