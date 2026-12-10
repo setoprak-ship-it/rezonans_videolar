@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 17 · Phaistos Diski
+- Phaistos Disc — Side A.jpg, Phaistos Disc — Side B.jpg — Gleb Simonov · kamu malı
+- Phaistos Disc - Side A - 6380 - crop1.jpg — C messier, düzenleme Bammesk · CC BY-SA 4.0
+- Phaistos Disc (js)01.jpg — Jerzystrzelecki · CC BY-SA 4.0
+- The Disc Of Pheastos (Front).jpg — Inferno986return · CC BY-SA 4.0
+- Phaistos Disc - Heraklion Archaeological Museum by Joy of Museums.jpg — Joyofmuseums · CC BY-SA 4.0
+- Central courtyard Phaistos palace Crete.jpg — Jebulon · CC0
+- Crete, Phaistos, foundations of the pillars of the ancient palace BW 2026-10-17 12-02-32.jpg — Berthold Werner · CC BY-SA 4.0
+- Linear A tablet from Zakros, AM Sitia, 258622.jpg — Zde · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 29 · Yonaguni Anıtı
 - Yonaguni Monument Twin Megaliths (with Divers), Arch, (above the Water), At the Yonaguni Monument, Big Turtle Rock — Melkov · CC0
 - Yonaguni Monument DSC02807, DSC02850 — Vincent Lou · CC BY 2.0
