@@ -1,0 +1,307 @@
+{
+ "publish_time": "19:00",
+ "timezone": "Europe/Istanbul",
+ "note": "status=ready olan ve file alanı dolu kayıtlar günlük görev tarafından YouTube'a yüklenir.",
+ "videos": [
+  {
+   "date": "2026-12-11",
+   "no": 9,
+   "topic": "Baalbek: 1.000 tonluk taşlar",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-12",
+   "no": 10,
+   "topic": "Sacsayhuamán duvarları",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-13",
+   "no": 11,
+   "topic": "Tunguska patlaması (1908)",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-14",
+   "no": 12,
+   "topic": "Nazca çizgileri",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-15",
+   "no": 13,
+   "topic": "Bağdat pili",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-16",
+   "no": 14,
+   "topic": "Mary Celeste hayalet gemisi",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-17",
+   "no": 15,
+   "topic": "Puma Punku",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-18",
+   "no": 16,
+   "topic": "Derinkuyu yeraltı şehri",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-19",
+   "no": 17,
+   "topic": "Phaistos diski",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-20",
+   "no": 18,
+   "topic": "Roanoke'un kayıp kolonisi",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-21",
+   "no": 19,
+   "topic": "Stonehenge (kış gündönümü)",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-22",
+   "no": 20,
+   "topic": "Rongorongo yazısı",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-23",
+   "no": 21,
+   "topic": "Somerton adamı",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-24",
+   "no": 22,
+   "topic": "Nebra gök diski",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-25",
+   "no": 23,
+   "topic": "Flannan deniz feneri bekçileri",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-26",
+   "no": 24,
+   "topic": "Gunung Padang tartışması",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-27",
+   "no": 25,
+   "topic": "Çatalhöyük",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-28",
+   "no": 26,
+   "topic": "Uluburun batığı (Kaş)",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-29",
+   "no": 27,
+   "topic": "Lycurgus kupası",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-30",
+   "no": 28,
+   "topic": "Şam çeliği",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2026-12-31",
+   "no": 29,
+   "topic": "Yonaguni anıtı",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-01",
+   "no": 30,
+   "topic": "İndus yazısı",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-02",
+   "no": 31,
+   "topic": "Ötzi, buz adamı",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-03",
+   "no": 32,
+   "topic": "Teotihuacan cıva tüneli",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-04",
+   "no": 33,
+   "topic": "Hessdalen ışıkları",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-05",
+   "no": 34,
+   "topic": "Karahantepe",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-06",
+   "no": 35,
+   "topic": "Büyük Zimbabve",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-07",
+   "no": 36,
+   "topic": "Kailasa tapınağı",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-08",
+   "no": 37,
+   "topic": "Tunç Çağı çöküşü ve Deniz Kavimleri",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  },
+  {
+   "date": "2027-01-09",
+   "no": 38,
+   "topic": "Codex Gigas",
+   "status": "planned",
+   "file": null,
+   "title": null,
+   "description": null,
+   "tags": null
+  }
+ ]
+}
