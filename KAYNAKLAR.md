@@ -1,5 +1,14 @@
 # Görsel kaynakları
 
+## 21 · Somerton Adamı
+- Glenelg North Beach 20230213 1.jpg — DXR · CC BY-SA 4.0
+- Glenelg S.A. (South Australia) - Town Hall, beach etc (16344317545).jpg — State Records NSW · kamu malı
+- Glenelg Beach, Glenelg, Australia (Unsplash).jpg — Mike Wilson · CC0
+- Adelaide 1935 (3254149369).jpg — State Library of South Australia · CC BY 2.0
+- MU KPB 041 - Edward FitzGerald - Edmund Dulac - Rubaiyat of Omar Khayyam - 0055.jpg — kamu malı
+- "Tamám Shud" kâğıdı ve şifre satırları: Rezonans'ın temsilî çizimleri
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 26 · Uluburun batığı
 - Turkey.Bodrum091.jpg — Georges Jansoone · CC BY-SA 3.0
 - Uluburun1.jpg — Martin Bahmann · CC BY-SA 3.0
