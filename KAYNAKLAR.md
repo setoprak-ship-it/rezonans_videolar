@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 14 · Mary Celeste
+- Mary Celeste (Amazon adıyla, 1861) tablosu — muhtemelen Honoré Pellegrin · kamu malı
+- Gravür, Mary Celeste — Wikimedia Commons · kamu malı
+- New York Harbor — George McCord · kamu malı
+- Benjamin, Sarah ve Sophia Briggs, Albert Richardson fotoğrafları — bilinmeyen fotoğrafçı · kamu malı
+- Kaptan Briggs'in yazı kutusu (Peabody Essex Müzesi) — Crawdad Blues · CC0
+- 26 Şubat 1873 gazete haberi — kamu malı
+- Arthur Conan Doyle, 1893 — Herbert Rose Barraud · kamu malı
+- Cebelitarık pulu, 1967 — Post of Gibraltar · kamu malı
+
+
 ## 13 – Bağdat Pili
 
 - Ironie pile Bagdad.jpg — Ironie, CC BY-SA 2.5
