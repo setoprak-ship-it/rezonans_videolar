@@ -1,5 +1,11 @@
 # Görsel kaynakları
 
+## 27 · Likurgos Kupası
+- British Museum The Lycurgus Cup 01, 03, 04, 05, 06, 07 (15022019) — Vassil · CC0
+- Lycurgus Cup red BM MME1958.12-2.1.jpg — Marie-Lan Nguyen · CC BY 2.5
+- Front of 4th century CE Roman Lycurgus Cup; Top view of the famed Lycurgus Cup — Chappsnet · CC BY 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 21 · Somerton Adamı
 - Glenelg North Beach 20230213 1.jpg — DXR · CC BY-SA 4.0
 - Glenelg S.A. (South Australia) - Town Hall, beach etc (16344317545).jpg — State Records NSW · kamu malı
