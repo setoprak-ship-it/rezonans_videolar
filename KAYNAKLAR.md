@@ -1,5 +1,17 @@
 # Görsel kaynakları
 
+## 10 – Sacsayhuamán
+
+- Big rock.jpg — Micahdrayton, kamu malı
+- From above Sacsayhuaman ruins — KimonBerlin, CC BY-SA 2.0
+- Sacsayhuamán, Cusco, Perú, 2015-07-31 (DD 05, 21, 27) — Diego Delso, CC BY-SA 4.0
+- Sacsayhuaman-Inca stone.jpg — Sharonkuei, CC BY-SA 4.0
+- 05 Saqsayhuaman (5), (8) — Ljuba brank, CC BY-SA 3.0
+- 009 1568 Sacsayhuamán - Peru.jpg — W. Bulach, CC BY-SA 4.0
+- Sacsayhuamán in 1877 by E. G. Squier (2 gravür) — kamu malı
+- FMIB 49785 North view … Sacsahuaman — W. L. Herndon, kamu malı
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 09 – Baalbek
 
 - Baalbek- largest stone.jpg, Baalbek-stoneofpregnantwoman.jpg — Ralph Ellis, CC BY-SA 4.0
