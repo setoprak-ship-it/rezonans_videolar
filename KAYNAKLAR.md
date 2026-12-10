@@ -1,5 +1,11 @@
 # Görsel kaynakları
 
+## 15 · Puma Punku
+- Puma Punku fotoğrafları (7_Puma_Punku, Puma_Punku5/6/9/10/11/12/14) — Brattarb · CC BY-SA 3.0
+- H blokları, oyma haç, temel levhası kenet yuvaları, manzara — Janikorpi · CC BY-SA 3.0
+- Güneş Kapısı, Tiwanaku — Pavel Špindler · CC BY 3.0
+- Tiwanaku, Bolivya — Sasha India · CC BY 2.0
+
 ## 14 · Mary Celeste
 - Mary Celeste (Amazon adıyla, 1861) tablosu — muhtemelen Honoré Pellegrin · kamu malı
 - Gravür, Mary Celeste — Wikimedia Commons · kamu malı
