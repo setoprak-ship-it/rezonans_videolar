@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 11 – Tunguska
+
+- Tunguska Ereignis-1.jpg — Kulik seferi, Mayıs 1929, kamu malı
+- A Cosmic Explosion Over Siberia (Landsat, 2024) — NASA Earth Observatory, kamu malı
+- Osharovo settlement on the Podkamennaya Tunguska River — ShavPS, CC BY-SA 3.0
+- 1908-07-29 Sibirskaya Zhizn — kamu malı
+- Moscow State University Tunguska event 2014 (müze fotoğrafları) — Artyom Svetlov, CC BY 4.0
+- Kulik Leonid Alekseevich.jpg — Y. Krinov, kamu malı; 1958 CPA 2196 (SSCB pulu) — kamu malı
+- Тунгус метеорит Топи Тунгуски 1930 — kamu malı
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 10 – Sacsayhuamán
 
 - Big rock.jpg — Micahdrayton, kamu malı
