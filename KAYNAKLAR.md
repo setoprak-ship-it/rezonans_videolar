@@ -1,5 +1,13 @@
 # Görsel kaynakları
 
+## 19 · Stonehenge
+- Sunrise at Stonehenge- Red sky in the morning.jpg — Stonehenge Stone Circle · CC BY 2.0
+- Stonehenge - geograph.org.uk - 1621156.jpg, 1621129.jpg; Sarsen Stones at Stonehenge - geograph.org.uk - 1627241.jpg — Peter Trimming · CC BY-SA 2.0
+- November Sunset from inside Stonehenge Stone Circle.jpg — Simon Banton · CC BY-SA 4.0
+- Stonehenge at sunset 01.jpg, 03.jpg; Heel Stone with visitors.jpg — Fanfwah · CC BY-SA 4.0
+- Stonehenge, jüngste Bauphase.jpg — Rodolfus Haranje · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 38 · Codex Gigas
 - Codex-Gigas-Devil-enhanced.jpg — Herman the Recluse (13. yy) · CC0
 - CodexGigas 106 Daniel.jpg; CodexGigas 505 Matthew.jpg — Podlažice Benedikten Manastırı · kamu malı
