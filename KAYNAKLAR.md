@@ -1,5 +1,14 @@
 # Görsel kaynakları
 
+## 22 · Nebra Gök Diski
+- 1600 Himmelsscheibe von Nebra sky disk anagoria.jpg — anagoria · kamu malı
+- Nebra disc 1.jpg — Frank Vincentz · kamu malı; Nebra 1b.jpg, Nebra solstice 1.jpg — Frank Vincentz · CC BY-SA 4.0
+- Himmelsscheibe.jpg — Christian Reinboth · CC BY-SA 4.0
+- Detail of one of the swords buried with the Nebra Sky Disc.png — WFS.Berlin · CC0
+- Himmelsscheibe von Nebra - Landesmuseum für Vorgeschichte in Halle.jpg — Shonagon · CC0
+- The Nebra Sky Disc ISS.jpg — Matthias Maurer · CC BY 2.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 27 · Likurgos Kupası
 - British Museum The Lycurgus Cup 01, 03, 04, 05, 06, 07 (15022019) — Vassil · CC0
 - Lycurgus Cup red BM MME1958.12-2.1.jpg — Marie-Lan Nguyen · CC BY 2.5
