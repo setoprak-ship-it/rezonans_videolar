@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 28 · Şam çeliği
+- Figure 4 - Damascus steel blade.PNG — Atdr gs · CC BY-SA 4.0
+- Sword (Shamshir) MET 36.25.1601; Sword (Shamshir) with Scabbard MET 36.25.1514ab — Metropolitan Museum of Art · CC0
+- Cementite spheroid aggregation.jpg — IPostSwords · CC BY-SA 4.0
+- South Indian Wootz Steel Sword.jpg — Mr McIntyre · CC BY-SA 4.0
+- ჯავარდნის ზოდის ამოღება ტიგელიდან (ოსტატი ზაქრო ნონიკაშვილი).jpg — Surprizi · CC BY-SA 4.0
+- Swords of Fath Ali Shah.jpg — مانفی · CC BY-SA 4.0
+- Forging of Damascus Steel in Solingen 01a.JPG — NearEMPTiness · CC BY-SA 3.0
+- Logenschwert Eos Krefeld.jpg — Cluster65 · CC BY-SA 4.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 22 · Nebra Gök Diski
 - 1600 Himmelsscheibe von Nebra sky disk anagoria.jpg — anagoria · kamu malı
 - Nebra disc 1.jpg — Frank Vincentz · kamu malı; Nebra 1b.jpg, Nebra solstice 1.jpg — Frank Vincentz · CC BY-SA 4.0
