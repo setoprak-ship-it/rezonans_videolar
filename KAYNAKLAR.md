@@ -1,5 +1,15 @@
 # Görsel kaynakları
 
+## 30 · İndus Yazısı
+- "Unicorn" Seal from Mohenjodaro, National Museum, Delhi — SpeakingArch · CC BY-SA 4.0
+- Indus civilisation seal unicorn at Indian Museum, Kolkata — Royroydeb · CC BY-SA 4.0
+- IndusValleySeals.JPG — World Imaging · CC BY-SA 3.0
+- Stamp seal and modern impression (MET DP23101) — The Metropolitan Museum of Art · CC0
+- Harappa Indus Valley seal with fighting scene, Indus Valley Twin Unicorns — Gary Todd · CC0
+- Mohenjo-daro.jpg, Great bath view Mohenjodaro.JPG — Saqib Qayyum · CC BY-SA 3.0
+- Water canal for the great bath - Mohenjo-daro.jpg — Quratulain · CC BY-SA 3.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 35 · Büyük Zimbabve
 - Great inclosure - Great Zimbabwe (15), Great Zimbabwe (10) — Fanny Schertzer · CC BY 3.0
 - Great-zim-aerial-looking-West.JPG — Janice Bell · CC BY-SA 4.0
