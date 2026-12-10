@@ -1,5 +1,13 @@
 # Görsel kaynakları
 
+## 20 · Rongorongo
+- Rongorongo tablet (4275771908).jpg — christopherhu · CC BY 2.0
+- Rongorongo R-a Atua-Mata-Riri.jpg, Rongorongo R-b Atua-Mata-Riri.jpg — yazar bilinmiyor · CC BY-SA 3.0
+- Easter Island, Ahu Tongariki (6691076041).jpg — Arian Zwegers · CC BY 2.0
+- Ahu-Tongariki-and-Traveling-Moai cropped.jpg — Bjørn Christian Tørrissen · CC BY-SA 4.0
+- Ahu Tongariki cropped.jpg — Rivi · CC BY-SA 3.0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 33 · Hessdalen Işıkları
 - Hessdalen - Fo30141603210072/088/095/105/117/148.jpg — Arkivverket · CC BY-SA 4.0
 - Night In Paradise (138497861).jpeg (temsilî, Lofoten) — Russo Francesco · CC BY 3.0
