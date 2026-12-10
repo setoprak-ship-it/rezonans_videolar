@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 08 – Dyatlov Geçidi
+
+- Dyatlov Pass incident 02.jpg — Sovyet müfettişleri, 26 Şubat 1959, Wikimedia Commons, kamu malı (Public domain)
+- Поход на Приполярный Урал (январь 1958 года) — Igor Dyatlov; foto Petr Bartolomey, Wikimedia Commons, CC BY-SA 2.0
+- Ауспия 2015.JPG — Futball80, Wikimedia Commons, CC BY-SA 4.0
+- 3d model of dyatlov pass 1.png — Merikanto, Wikimedia Commons, CC BY-SA 4.0
+- Dyatlov. Volume 1 (kapak, s. 340, 370, 384) — Sverdlovsk Bölge Savcılığı, 1959, Wikimedia Commons, kamu malı (Public domain)
+- Фото членов тургруппы Игоря Дятлова.jpg — Dmitriy Nikişin, Wikimedia Commons, kamu malı (Public domain)
+- Müzik: Rezonans için özel üretildi (rüzgâr, soğuk drone, çan)
+- Seslendirme: Speko (Cartesia, Türkçe hazır sesler: Emre ve Aylin)
+
 ## 07 – Antikythera Mekanizması
 
 - Antikythera.JPG — Jimmyoneill (English Wikipedia), Wikimedia Commons, CC BY-SA 3.0
