@@ -1,5 +1,12 @@
 # Görsel kaynakları
 
+## 23 · Flannan deniz feneri
+- The lighthouse on Eilean Mor of the Flannan Isles (geograph 100454) — Marc Calhoun · CC BY-SA 2.0
+- Flannan Isles (geograph 3201924, 3206197, 3201960, 3204900, 3206191, 3201954) — Chris Downer · CC BY-SA 2.0
+- Stormy Seas near Jarlshof (geograph 5918573) — David Dixon · CC BY-SA 2.0
+- Admiralty Chart No 3331 Flannan Isles, 1903 — kamu malı
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 36 · Kailasa
 - Kailasa Ellora.jpg, Ellora Cave 16 Kailasa Temple.jpg — Shishirdasika · CC BY-SA 4.0
 - Kailasa temple overview, Ellora.jpg — Ms Sarah Welch · CC BY-SA 4.0
