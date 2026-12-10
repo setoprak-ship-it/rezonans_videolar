@@ -1,5 +1,16 @@
 # Görsel kaynakları
 
+## 13 – Bağdat Pili
+
+- Ironie pile Bagdad.jpg — Ironie, CC BY-SA 2.5
+- PartherJar InnerSystem.jpg — Tympanus, CC BY-SA 3.0; Parther Cu-Fe-Elektroden.jpg — Tympanus, telifsiz kullanım
+- Iraq. Arch of Ctesiphon (LOC matpc.16068) — Matson Koleksiyonu, kamu malı
+- Gold coin of Shapur I, Ctesiphon mint — Classical Numismatic Group, CC BY-SA 3.0
+- Ctesiphon Exhibition - Pergamonmuseum Berlin 2017 — PersianDutchNetwork, CC BY-SA 4.0
+- VoltaBattery.JPG — GuidoB, CC BY-SA 3.0
+- Wall panel with a charging boar (MET) — CC0
+- Müzik: Rezonans için özel üretildi · Seslendirme: Speko (Cartesia: Emre, Aylin)
+
 ## 12 – Nazca Çizgileri
 
 - Líneas de Nazca, Nazca, Perú, 2015-07-29 (DD 39, 46, 49, 52, 54, 55, 58, 61, 62) — Diego Delso, CC BY-SA 4.0
